@@ -52,7 +52,7 @@ This public repository distributes binaries, documentation and issues; private s
 
 ## 💬 Community & support
 
-[Telegram](https://t.me/isle_universal) · [4PDA](https://4pda.to/forum/index.php?showtopic=1119615&view=findpost&p=145819882) · [Report a bug](../../issues) · [Boosty](https://boosty.to/haradreamer)
+[Telegram](https://t.me/isle_universal) · [4PDA](https://4pda.to/forum/index.php?showtopic=1119615&view=findpost&p=145819882) · [Report a bug](../../issues)
 
 Free independent project. Support is voluntary. Not affiliated with HONOR, HUAWEI or Google.
 
