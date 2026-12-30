@@ -56,4 +56,6 @@ This public repository distributes binaries, documentation and issues; private s
 
 Free independent project. Support is voluntary. Not affiliated with HONOR, HUAWEI or Google.
 
+If you find **Isle** useful, give it a ⭐ on [GitHub](https://github.com/Haradreamer/Isle-HONOR-app). It helps the project grow.
+
 **Haradreamer**
